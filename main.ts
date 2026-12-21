@@ -1,12 +1,12 @@
-// Snooze excuse, first entry on a just-opened free bounty.
-// Sixteen candidates were written; the dream promotion was strongest.
-// Asking the alarm directly matches the brief's five-more-minutes plea.
-// A dream promotion is a specific, sleepy status to protect.
-// Not seeing the salary yet is the delayed punchline.
-// Please, alarm keeps the half-asleep politeness believable.
+// Snooze excuse, rewrite after round one ranked 1339 of 4279.
+// Sixteen fresh candidates were written; the pillow bargain was strongest.
+// Please, alarm keeps the half-asleep politeness of the brief.
+// A pillow offering to take the 9 a.m. meeting is a specific trade.
+// Staying in bed becomes a business decision, not laziness.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "Please, alarm, five more minutes — my dream just promoted me and I haven't seen the salary yet.";
+  "Please, alarm, five more minutes — my pillow just offered to take my 9 a.m. meeting if I stay.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
-// Revision 2026-12-20 evening: dream promotion line, 95 characters, final.
+// Revision one: line is 94 characters, inside the length gate.
+// Revision two: meeting detail kept, it makes the trade concrete.
